@@ -23,7 +23,7 @@ func module(t *testing.T) string {
 		t.Fatal(err)
 	}
 	for name, src := range map[string]string{
-		"go.mod": "module cli\n\ngo 1.26.0\n\nrequire github.com/gucodero/tagman v0.0.0\n\nreplace github.com/gucodero/tagman => " + root + "\n",
+		"go.mod": "module cli\n\ngo 1.26.0\n\nrequire github.com/keltam-labs/tagman v0.0.0\n\nreplace github.com/keltam-labs/tagman => " + root + "\n",
 		"go.sum": string(sum),
 		"a.go":   "package cli\n\ntype A struct {\n\tX string `validate:\"required\"`\n}\n",
 	} {

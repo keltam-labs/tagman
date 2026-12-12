@@ -14,7 +14,7 @@ import (
 
 	"golang.org/x/tools/go/packages"
 
-	"github.com/gucodero/tagman/internal/diag"
+	"github.com/keltam-labs/tagman/internal/diag"
 )
 
 const (
@@ -152,7 +152,7 @@ func load(cfg Config, diags *diag.List) (*loaded, error) {
 	}
 	if l.builtin == nil || len(l.builtin.Errors) > 0 {
 		d := diags.Report(diag.NoRules, token.Position{}, "cannot load %s, the rules that tagman includes", RulesPath)
-		d.Details = []string{"add tagman to the module: go get github.com/gucodero/tagman"}
+		d.Details = []string{"add tagman to the module: go get github.com/keltam-labs/tagman"}
 		return nil, nil
 	}
 	collectLoadErrors(append(slices.Clone(l.user), l.context...), cfg.Pending, diags)

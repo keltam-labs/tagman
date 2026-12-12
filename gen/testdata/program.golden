@@ -15,7 +15,7 @@
               "params": [
                 "2"
               ],
-              "func": "github.com/gucodero/tagman/rules.MinString",
+              "func": "github.com/keltam-labs/tagman/rules.MinString",
               "builtin": true,
               "deref": true
             }
@@ -31,7 +31,7 @@
               "params": [
                 "3"
               ],
-              "func": "github.com/gucodero/tagman/rules.MaxSlice",
+              "func": "github.com/keltam-labs/tagman/rules.MaxSlice",
               "builtin": true
             }
           ],
@@ -51,7 +51,7 @@
               "rules": [
                 {
                   "name": "lowercase",
-                  "func": "github.com/gucodero/tagman/rules.Lowercase",
+                  "func": "github.com/keltam-labs/tagman/rules.Lowercase",
                   "builtin": true
                 }
               ]
@@ -72,7 +72,7 @@
           "rules": [
             {
               "name": "required",
-              "func": "github.com/gucodero/tagman/rules.Required",
+              "func": "github.com/keltam-labs/tagman/rules.Required",
               "builtin": true
             }
           ]

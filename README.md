@@ -5,14 +5,14 @@ reflection en runtime, y con reglas propias que se escriben como funciones.
 
 > **Estado: v0.3, antes de 1.0: la API puede cambiar entre versiones menores**
 > (ver [Cambios incompatibles](#cambios-incompatibles)). Forma parte de la familia de
-> [newman](https://github.com/gucodero/newman) (inyección de dependencias) y
-> [netman](https://github.com/gucodero/netman) (framework HTTP), pero no depende
+> [newman](https://github.com/keltam-labs/newman) (inyección de dependencias) y
+> [netman](https://docs.keltam.com/netman/) (framework HTTP), pero no depende
 > de ninguno.
 
 ## Cómo se ve
 
 ```go
-//go:generate go run github.com/gucodero/tagman/cmd/tagman
+//go:generate go run github.com/keltam-labs/tagman/cmd/tagman
 
 type SignUp struct {
 	Email    string    `json:"email"    validate:"required,email"`
@@ -56,13 +56,13 @@ El ejemplo completo, con su test, está en [`examples/signup`](examples/signup).
 ## Instalación
 
 ```sh
-go get github.com/gucodero/tagman
+go get github.com/keltam-labs/tagman
 ```
 
 Y en cada paquete con structs a validar (o una sola vez con `./...`):
 
 ```go
-//go:generate go run github.com/gucodero/tagman/cmd/tagman
+//go:generate go run github.com/keltam-labs/tagman/cmd/tagman
 ```
 
 ## Tags
@@ -241,7 +241,7 @@ los que ya tienen el contenido correcto.
 
 ### Como librería: `gen`
 
-[`github.com/gucodero/tagman/gen`](gen/gen.go) corre tagman desde otro
+[`github.com/keltam-labs/tagman/gen`](gen/gen.go) corre tagman desde otro
 programa, como hace netman para encadenar sus generadores en memoria:
 
 ```go
@@ -297,6 +297,10 @@ gen.Config{Dir: dir, NoVerify: true, Pending: func(name string) bool {
 
 ## Cambios incompatibles
 
+- **Sin publicar:** usa `github.com/keltam-labs/tagman` como ruta del módulo.
+  Actualiza los imports y las directivas `go:generate`, y vuelve a generar con
+  `go generate ./...`.
+
 - **v0.2.0:** `FieldError.Path` pasa de `string` a `tagman.Path`: usa
   `fe.Path.String()` donde comparabas o imprimías el texto. El código generado
   por v0.1 no compila con v0.2: corre `go generate` al actualizar.
@@ -317,7 +321,7 @@ signup.go:12:2: tagman: field Age of SignUp: rule email does not accept int (TM2
 |---|---|
 | TM001 | El código no compila |
 | TM002 | Ningún paquete coincide con los patrones |
-| TM003 | No se pudo cargar github.com/gucodero/tagman/rules |
+| TM003 | No se pudo cargar github.com/keltam-labs/tagman/rules |
 | TM004 | Un tipo que tagman necesita lo declara un generador que corre después |
 | TM101 | Una función //tagman:rule tiene una firma inválida |
 | TM102 | Directiva //tagman mal escrita o fuera de lugar |

@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/gucodero/tagman"
+	"github.com/keltam-labs/tagman"
 )
 
 func valid() SignUp {

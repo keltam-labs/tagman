@@ -4,7 +4,7 @@ package checks
 import (
 	"errors"
 
-	"github.com/gucodero/tagman/rules"
+	"github.com/keltam-labs/tagman/rules"
 )
 
 // Positive is a generic rule.

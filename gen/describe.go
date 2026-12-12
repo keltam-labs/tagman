@@ -3,7 +3,7 @@ package gen
 import (
 	"go/types"
 
-	"github.com/gucodero/tagman/internal/analysis"
+	"github.com/keltam-labs/tagman/internal/analysis"
 )
 
 // Program describes the Validate methods that a run generates: the rules of
@@ -55,7 +55,7 @@ type Rule struct {
 	Name   string   `json:"name"`
 	Params []string `json:"params,omitempty"`
 	// Func is the function that implements it, qualified by package path:
-	// "github.com/gucodero/tagman/rules.MinString".
+	// "github.com/keltam-labs/tagman/rules.MinString".
 	Func string `json:"func"`
 	// Builtin is set for the rules that tagman includes, whose meaning a
 	// tool may know; the others are rules of the user.

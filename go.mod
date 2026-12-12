@@ -1,4 +1,4 @@
-module github.com/gucodero/tagman
+module github.com/keltam-labs/tagman
 
 go 1.26.0
 

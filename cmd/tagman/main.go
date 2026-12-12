@@ -1,7 +1,7 @@
 // Command tagman generates, in each package, a tagman_gen.go with a method
 // Validate for each struct type with validate tags. Use it from go:generate:
 //
-//	//go:generate go run github.com/gucodero/tagman/cmd/tagman ./...
+//	//go:generate go run github.com/keltam-labs/tagman/cmd/tagman ./...
 //
 // Usage:
 //
@@ -21,7 +21,7 @@
 // Problems are reported compiler-style, with a code such as TM201 that the
 // README of tagman documents. The exit status is 0 on success, 1 when there
 // are problems or -check fails, and 2 for wrong usage. The package
-// github.com/gucodero/tagman/gen runs tagman as a library.
+// github.com/keltam-labs/tagman/gen runs tagman as a library.
 package main
 
 import (
@@ -34,8 +34,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/gucodero/tagman/gen"
-	"github.com/gucodero/tagman/internal/diag"
+	"github.com/keltam-labs/tagman/gen"
+	"github.com/keltam-labs/tagman/internal/diag"
 )
 
 func main() { os.Exit(run(os.Args[1:], os.Stdout, os.Stderr)) }
