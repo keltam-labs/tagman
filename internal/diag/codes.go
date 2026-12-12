@@ -34,7 +34,7 @@ const (
 )
 
 // DocURL is the address of the documentation of the codes.
-const DocURL = "https://github.com/gucodero/tagman/blob/main/README.md#diagnósticos"
+const DocURL = "https://github.com/keltam-labs/tagman/blob/main/README.md#diagnósticos"
 
 // Info documents a code.
 type Info struct {
@@ -48,7 +48,7 @@ type Info struct {
 var registry = []Info{
 	{CompileError, Error, "El código no compila"},
 	{NoPackages, Error, "Ningún paquete coincide con los patrones"},
-	{NoRules, Error, "No se pudo cargar github.com/gucodero/tagman/rules"},
+	{NoRules, Error, "No se pudo cargar github.com/keltam-labs/tagman/rules"},
 	{PendingType, Error, "Un tipo que tagman necesita lo declara un generador que corre después"},
 	{BadRule, Error, "Una función //tagman:rule tiene una firma inválida"},
 	{BadDirective, Error, "Directiva //tagman mal escrita o fuera de lugar"},

@@ -21,7 +21,7 @@ import (
 
 	"golang.org/x/tools/go/packages"
 
-	"github.com/gucodero/tagman/internal/analysis"
+	"github.com/keltam-labs/tagman/internal/analysis"
 )
 
 // Generate writes the source of tagman_gen.go for pkg, with the methods of

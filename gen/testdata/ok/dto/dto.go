@@ -4,8 +4,8 @@ package dto
 import (
 	"errors"
 
-	"github.com/gucodero/tagman/gen/testdata/ok/checks"
-	"github.com/gucodero/tagman/gen/testdata/ok/external"
+	"github.com/keltam-labs/tagman/gen/testdata/ok/checks"
+	"github.com/keltam-labs/tagman/gen/testdata/ok/external"
 )
 
 type Status string

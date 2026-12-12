@@ -178,7 +178,7 @@ func module(t *testing.T) (string, func(name, src string)) {
 	}
 	wd, _ := os.Getwd()
 	root := filepath.Join(wd, "..")
-	write("go.mod", "module stale\n\ngo 1.26.0\n\nrequire github.com/gucodero/tagman v0.0.0\n\nreplace github.com/gucodero/tagman => "+root+"\n")
+	write("go.mod", "module stale\n\ngo 1.26.0\n\nrequire github.com/keltam-labs/tagman v0.0.0\n\nreplace github.com/keltam-labs/tagman => "+root+"\n")
 	sum, err := os.ReadFile(filepath.Join(root, "go.sum"))
 	if err != nil {
 		t.Fatal(err)

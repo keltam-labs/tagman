@@ -19,14 +19,14 @@ import (
 
 	"golang.org/x/tools/go/packages"
 
-	"github.com/gucodero/tagman/internal/diag"
+	"github.com/keltam-labs/tagman/internal/diag"
 )
 
 const (
 	// RulesPath is the import path of the rules that tagman includes.
-	RulesPath = "github.com/gucodero/tagman/rules"
+	RulesPath = "github.com/keltam-labs/tagman/rules"
 	// RuntimePath is the import path of the runtime of generated code.
-	RuntimePath = "github.com/gucodero/tagman"
+	RuntimePath = "github.com/keltam-labs/tagman"
 	// BuildTag is the build constraint of generated files, !tagmangen, which
 	// other tools may set to leave them out.
 	BuildTag = "tagmangen"

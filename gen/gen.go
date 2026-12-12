@@ -24,9 +24,9 @@ import (
 
 	"golang.org/x/tools/go/packages"
 
-	"github.com/gucodero/tagman/internal/analysis"
-	"github.com/gucodero/tagman/internal/codegen"
-	"github.com/gucodero/tagman/internal/diag"
+	"github.com/keltam-labs/tagman/internal/analysis"
+	"github.com/keltam-labs/tagman/internal/codegen"
+	"github.com/keltam-labs/tagman/internal/diag"
 )
 
 const (

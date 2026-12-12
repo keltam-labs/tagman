@@ -5,7 +5,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/gucodero/tagman"
+	"github.com/keltam-labs/tagman"
 )
 
 type failing struct{}

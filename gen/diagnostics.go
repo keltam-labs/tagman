@@ -3,7 +3,7 @@ package gen
 import (
 	"go/token"
 
-	"github.com/gucodero/tagman/internal/diag"
+	"github.com/keltam-labs/tagman/internal/diag"
 )
 
 // Diagnostic is a problem in the code, with a stable code such as TM201. Its

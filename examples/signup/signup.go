@@ -7,13 +7,13 @@
 //	go generate ./examples/signup
 package signup
 
-//go:generate go run github.com/gucodero/tagman/cmd/tagman
+//go:generate go run github.com/keltam-labs/tagman/cmd/tagman
 
 import (
 	"errors"
 	"time"
 
-	"github.com/gucodero/tagman"
+	"github.com/keltam-labs/tagman"
 )
 
 // Plan is a named string type: rules accept it like a string.

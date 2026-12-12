@@ -14,7 +14,7 @@ import (
 
 	"golang.org/x/tools/go/packages"
 
-	"github.com/gucodero/tagman/internal/diag"
+	"github.com/keltam-labs/tagman/internal/diag"
 )
 
 func reflectTag(tag, key string) string { return reflect.StructTag(tag).Get(key) }

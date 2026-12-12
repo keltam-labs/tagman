@@ -5,8 +5,8 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/gucodero/tagman"
-	"github.com/gucodero/tagman/gen/testdata/ok/external"
+	"github.com/keltam-labs/tagman"
+	"github.com/keltam-labs/tagman/gen/testdata/ok/external"
 )
 
 // This test runs from generator_test with the generated file overlaid.
